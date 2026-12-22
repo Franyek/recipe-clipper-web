@@ -1,23 +1,23 @@
 :root {
-  --bg: #fbf8f4;
+  --bg: #faf8f0;
   --bg-alt: #ffffff;
-  --text: #241c14;
-  --text-muted: #6b6055;
-  --border: #ece4d8;
-  --accent: #d9622b;
+  --text: #1b2a20;
+  --text-muted: #5a665d;
+  --border: #e2ddcc;
+  --accent: #3f7d4e;
   --accent-text: #ffffff;
-  --card-shadow: 0 1px 2px rgba(36, 28, 20, 0.06), 0 8px 24px rgba(36, 28, 20, 0.05);
+  --card-shadow: 0 1px 2px rgba(27, 42, 32, 0.06), 0 8px 24px rgba(27, 42, 32, 0.05);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #191410;
-    --bg-alt: #221b15;
-    --text: #f3ece2;
-    --text-muted: #b3a698;
-    --border: #35291f;
-    --accent: #ef7d44;
-    --accent-text: #1a1109;
+    --bg: #111c15;
+    --bg-alt: #18281e;
+    --text: #f4f1e6;
+    --text-muted: #a9b5aa;
+    --border: #2a3e31;
+    --accent: #82c092;
+    --accent-text: #0f1b13;
     --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.25);
   }
 }
@@ -72,16 +72,16 @@ header.site {
 }
 
 .brand .mark {
-  width: 28px;
-  height: 28px;
-  border-radius: 8px;
-  background: var(--accent);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--accent-text);
-  font-size: 15px;
-  font-weight: 800;
+  width: 32px;
+  height: 32px;
+  display: block;
+}
+
+.hero .logo {
+  width: 104px;
+  height: 104px;
+  display: block;
+  margin: 0 auto 24px;
 }
 
 .nav-links {
