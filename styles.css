@@ -150,6 +150,68 @@ main {
   border-color: var(--border);
 }
 
+.hero .soon {
+  margin: 0 0 14px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.signup {
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+.signup label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.signup-row {
+  display: flex;
+  gap: 10px;
+}
+
+.signup input[type="email"] {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--text-muted);
+  border-radius: 10px;
+  background: var(--bg-alt);
+  color: var(--text);
+  font: inherit;
+  font-size: 16px;
+}
+
+.signup input[type="email"]:focus-visible,
+.signup button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.signup button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.signup .trap {
+  display: none;
+}
+
+.signup .consent {
+  margin: 12px 0 0;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+@media (max-width: 420px) {
+  .signup-row {
+    flex-direction: column;
+  }
+}
+
 .steps {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
